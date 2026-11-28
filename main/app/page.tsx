@@ -102,7 +102,7 @@ export default function Home() {
           {featuredProjects.map((project) => (
             <li key={project.slug}>
               <Link
-                href={`/projects#${project.slug}`}
+                href={project.caseStudyHref ?? `/projects#${project.slug}`}
                 className={`group flex h-full flex-col bg-surface border border-line rounded-[var(--radius-lg)] [box-shadow:var(--shadow-sm)] p-6 hover:-translate-y-0.5 hover:[box-shadow:var(--shadow-md)] transition duration-[180ms] ${focusClass}`}
               >
                 <span className={eyebrowClass}>{project.category}</span>

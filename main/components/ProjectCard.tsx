@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Project } from "@/content/projects";
 import { TagList } from "@/components/TagList";
 
@@ -68,7 +69,7 @@ export function ProjectCard({ project }: { project: Project }) {
   const titleId = `${project.slug}-title`;
   const meta = [project.period, project.role].filter(Boolean).join(" · ");
   const hasTags = Boolean(project.tags && project.tags.length > 0);
-  const hasFooter = hasTags || Boolean(project.link);
+  const hasFooter = hasTags || Boolean(project.link) || Boolean(project.caseStudyHref);
 
   return (
     <article
@@ -114,6 +115,16 @@ export function ProjectCard({ project }: { project: Project }) {
       {hasFooter && (
         <div className="mt-8 pt-6 border-t border-line flex flex-wrap items-center justify-between gap-4">
           {hasTags && project.tags && <TagList tags={project.tags} />}
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          {project.caseStudyHref && (
+            <Link
+              href={project.caseStudyHref}
+              className="inline-flex items-center gap-1 font-semibold text-[length:var(--text-sm)] text-[var(--text-accent)] hover:underline underline-offset-4 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--teal)]"
+            >
+              Read the full story
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
           {project.link && (
             <a
               href={project.link.href}
@@ -126,6 +137,7 @@ export function ProjectCard({ project }: { project: Project }) {
               <span className="sr-only">(opens in a new tab)</span>
             </a>
           )}
+          </div>
         </div>
       )}
     </article>
