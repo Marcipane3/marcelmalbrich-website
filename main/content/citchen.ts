@@ -93,7 +93,7 @@ export const product = {
     "Shopping list sorted by supermarket aisle",
     "Weekly planner and pantry stock",
     "AI capture from a photo or a link",
-    "Macros — added after a friend asked for them",
+    "Macros — added after friends asked for them",
     "Four languages: German, English, Spanish, Danish",
   ],
   usage: {
@@ -278,8 +278,13 @@ export const credits = {
   title: "Thanks",
   items: [
     "My brother Henrik Malbrich, who works at Google — for the advice to build fast and keep going.",
-    "A friend who suggested and drove the macros feature — and loved the app.",
+    "My friends Luis Pischel and Felix Kontowski — for suggesting and driving the macros feature, and for loving the app.",
   ],
+  /** PLACEHOLDER wording — Henrik will replace it with his own sentence. */
+  quote: {
+    text: "Get the first version out fast, then keep going. You learn more from a working app than from a perfect plan.",
+    author: "Henrik Malbrich, works at Google",
+  },
 };
 
 export const cta = {
