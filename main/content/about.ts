@@ -22,6 +22,15 @@ export const aboutIntro = {
   intro: "I make systems fit the way people actually work — and then make people want to use them.",
 };
 
+/** Photo beside the bio (file in main/public/about/). */
+export const aboutPhoto = {
+  src: "/about/shanghai.jpg",
+  width: 1400,
+  height: 1050,
+  alt: "Marcel smiling on the riverside promenade in Shanghai, with the Pudong skyline and the Oriental Pearl Tower behind him",
+  caption: "Shanghai, 2026",
+};
+
 /** Each string is its own paragraph. */
 export const bio: string[] = [
   "I grew up in Bordenau, a village near Hannover, and studied industrial engineering in a dual program with Continental. In 2023 I moved to Copenhagen for my master’s at DTU — and stayed.",
