@@ -51,6 +51,8 @@ export type Project = {
   image?: ProjectImage;
   /** Optional outbound link. Leave out for no link. */
   link?: ProjectLink;
+  /** Optional in-site page with the full story, e.g. "/projects/citchen". */
+  caseStudyHref?: string;
 };
 
 export const projects: Project[] = [
@@ -101,28 +103,29 @@ export const projects: Project[] = [
   {
     slug: "citchen",
     category: "Side project",
-    title: "Citchen — my personal cookbook app",
+    title: "Citchen — a cookbook app I built with AI",
     period: "May 2026–present",
-    role: "Solo project, built with Claude Code",
+    role: "Product owner — the AI writes the code, I decide and release",
     summary:
-      "An installable, offline-first cookbook app I designed and built with AI — try it yourself.",
+      "A cookbook app I use every week. I built it with AI and run it through a governed pipeline of agents — with me as product owner and the only person who can release.",
     whatItWas:
-      "It started with wanting to cook better. Citchen (spelled that way on purpose) is an installable, offline-first web app with around 105 recipes, a shopping list grouped by supermarket aisle, meal planning, pantry stock and a step-by-step cooking mode. Recipes sync through your own Google Drive, the interface switches between German, English, Spanish and Danish, and optional AI features run on your own API key — no server involved.",
+      "It started with recipes I wrote with Claude and wanted to keep. Citchen (spelled that way on purpose) is an installable, offline-first web app with around 105 recipes, a shopping list sorted by supermarket aisle, a weekly planner, pantry stock, a step-by-step cooking mode and AI that turns a photo or a link into a recipe card. Recipes live in your own Google Drive and the AI runs on your own API key — no server holds your recipes. The first version took two evenings and a weekend.",
     whatIDid: [
-      "Defined the scope and made the architecture decisions — offline-first, no backend, and bring-your-own-key for the AI features.",
-      "Built it almost entirely through AI-assisted development with Claude Code, working in phases with clear checkpoints.",
-      "Rebuilt it from the ground up as a second version, keeping every feature from the first.",
+      "Act as product owner: I decide what gets built, answer the agents’ questions and am the only person who can release.",
+      "Set up a governed pipeline of AI agents — a builder, independent reviewers and release guards — where every change is proven by a test.",
+      "Merge every release myself and test it on a real phone before it goes live — about 2–3 hours of my time a week.",
     ],
     whatILearned: [
-      "With AI writing the code, the skill that matters is knowing what to ask for — and spotting when the answer is wrong.",
-      "Early architecture choices — no server, data in your own Drive — kept the app simple to run and free to share.",
-      "Building something end to end surfaces a hundred small decisions you never see when you only review someone else’s spec.",
+      "The roadmap phase is the hardest: if the AI doesn’t challenge my assumptions, things get built in the wrong direction.",
+      "Make “done” checkable — a test that fails without the change means I don’t have to take the AI’s word for it.",
+      "Enforce rules in the system, not in the prompt. A prompt can be ignored; a required check cannot.",
     ],
-    tags: ["Progressive web app", "AI-assisted development", "Claude Code", "Offline-first"],
+    tags: ["AI governance", "AI-assisted development", "Claude Code", "Progressive web app"],
     link: {
       href: "https://marcipane3.github.io/Citchen/v2/",
       label: "Try the app",
     },
+    caseStudyHref: "/projects/citchen",
   },
   {
     slug: "henmarsell",

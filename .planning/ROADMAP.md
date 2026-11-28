@@ -108,6 +108,10 @@ Plans: built inline 2026-10-28
 - [x] No link from main site (LAB-02) — verified by grep
 - [ ] Vercel project (Root Directory `lab/`) + `lab.marcelmalbrich.com` CNAME in Cloudflare (LAB-01) — needs Marcel
 
+## Post-launch additions
+
+- [x] Citchen case study page `/projects/citchen` (2026-11-28) — built from the Citchen showcase brief (`docs/showcase/STORY.md` in the Citchen repo): hero numbers, origin story, honest product section, animated "watch it build" re-enactment, cost block, operating model, eight learnings, credits and CTA. Citchen card on /projects and the home teaser now link to it. Open items from the brief (client positioning, Henrik's own sentence, friend's name) still need Marcel.
+
 ## Backlog
 
 ### 999.1: Playful layer (idea, not scheduled)

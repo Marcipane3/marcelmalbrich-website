@@ -22,7 +22,7 @@ export function NavLinks() {
   return (
     <div className="flex items-center gap-6 whitespace-nowrap py-2">
       {links.map(({ label, href }) => {
-        const isActive = pathname === href;
+        const isActive = pathname === href || pathname.startsWith(`${href}/`);
         return (
           <Link
             key={href}
