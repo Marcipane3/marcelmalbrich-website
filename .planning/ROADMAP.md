@@ -112,6 +112,8 @@ Plans: built inline 2026-10-28
 
 - [x] Citchen case study page `/projects/citchen` (2026-11-28) — built from the Citchen showcase brief (`docs/showcase/STORY.md` in the Citchen repo): hero numbers, origin story, honest product section, animated "watch it build" re-enactment, cost block, operating model, eight learnings, credits and CTA. Citchen card on /projects and the home teaser now link to it. Open items from the brief (client positioning, Henrik's own sentence, friend's name) still need Marcel.
 
+- [x] Photos added (2026-11-28): home portrait, project cards for festivals, Citchen and henmarsell, skiing card on /personal, three app screenshots on /projects/citchen. Web copies are resized with metadata (incl. GPS) stripped; originals stay in `Content/`. Still without a photo: PPM rollout card, football card.
+
 ## Backlog
 
 ### 999.1: Playful layer (idea, not scheduled)

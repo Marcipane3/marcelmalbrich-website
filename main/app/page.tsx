@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { hero, stats, featured, contactCta } from "@/content/home";
 import { projects } from "@/content/projects";
@@ -10,16 +11,18 @@ const focusClass =
   "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--teal)]";
 const textLinkClass = `inline-flex items-center gap-1 font-semibold text-[length:var(--text-sm)] text-[var(--text-accent)] hover:underline underline-offset-4 rounded-sm ${focusClass}`;
 
-/** Large "MM" initials disc — stands in for a portrait until Marcel supplies a photo. */
-function PortraitPlaceholder() {
+/** Round portrait photo (main/public/portrait.jpg). */
+function Portrait() {
   return (
-    <div
-      role="img"
-      aria-label="Marcel Malbrich — portrait coming soon"
-      className="grid place-items-center size-40 md:size-64 rounded-full font-serif font-semibold text-[length:var(--display-md)] md:text-[length:var(--display-lg)] text-[var(--on-brand)] [box-shadow:var(--shadow-brand)]"
-      style={{ background: "linear-gradient(140deg, var(--teal-bright), var(--teal-deep))" }}
-    >
-      <span aria-hidden="true">MM</span>
+    <div className="relative size-40 md:size-64 overflow-hidden rounded-full [box-shadow:var(--shadow-lg)]">
+      <Image
+        src="/portrait.jpg"
+        alt="Marcel Malbrich smiling, in front of a traditional Japanese castle"
+        fill
+        priority
+        sizes="(min-width: 768px) 256px, 160px"
+        className="object-cover"
+      />
     </div>
   );
 }
@@ -61,7 +64,7 @@ export default function Home() {
           </div>
         </div>
         <div className="order-1 md:order-2 flex md:justify-center">
-          <PortraitPlaceholder />
+          <Portrait />
         </div>
       </section>
 

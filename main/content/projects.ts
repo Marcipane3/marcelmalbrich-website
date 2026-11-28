@@ -99,6 +99,10 @@ export const projects: Project[] = [
       "Community projects succeed when people feel ownership, not when the plan looks good on paper.",
     ],
     tags: ["Event management", "Budgeting & fundraising", "Volunteer coordination"],
+    image: {
+      src: "/projects/festivals.jpg",
+      alt: "Evening crowd dancing in front of the lit stage at the “Hajo dreht auf” festival in Bordenau",
+    },
   },
   {
     slug: "citchen",
@@ -126,6 +130,10 @@ export const projects: Project[] = [
       label: "Try the app",
     },
     caseStudyHref: "/projects/citchen",
+    image: {
+      src: "/projects/citchen.jpg",
+      alt: "Three Citchen app screens: the shopping list, the cookbook and the AI assistant",
+    },
   },
   {
     slug: "henmarsell",
@@ -147,5 +155,9 @@ export const projects: Project[] = [
       "Running something end to end, with your own money and time on the line, builds a different kind of confidence than working inside someone else’s system.",
     ],
     tags: ["E-commerce", "Amazon", "Pricing & marketing"],
+    image: {
+      src: "/projects/henmarsell.jpg",
+      alt: "A clear fish tower standing in a garden pond, with orange goldfish swimming up inside it above the water line",
+    },
   },
 ];

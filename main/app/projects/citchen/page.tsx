@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   meta,
@@ -158,6 +159,23 @@ export default function CitchenCaseStudy() {
             </div>
           </div>
         </div>
+      <ul className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+          {product.screens.map((screen) => (
+            <li key={screen.src}>
+              <figure>
+                <Image
+                  src={screen.src}
+                  alt={screen.alt}
+                  width={screen.width}
+                  height={screen.height}
+                  sizes="(min-width: 640px) 30vw, 100vw"
+                  className="w-full h-auto rounded-[var(--radius-lg)] border border-line [box-shadow:var(--shadow-md)]"
+                />
+                <figcaption className="mt-3 text-[length:var(--text-sm)] text-ink-soft">{screen.caption}</figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* Watch it build */}
