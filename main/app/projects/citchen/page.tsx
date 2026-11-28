@@ -279,6 +279,12 @@ export default function CitchenCaseStudy() {
               </li>
             ))}
           </ul>
+          <figure className="mt-4 border-l-2 border-[var(--teal)] pl-4">
+            <blockquote className="font-serif italic text-[length:var(--text-lg)] text-ink">
+              “{credits.quote.text}”
+            </blockquote>
+            <figcaption className="mt-1 text-[length:var(--text-xs)] text-ink-soft">— {credits.quote.author}</figcaption>
+          </figure>
         </div>
       </section>
 
