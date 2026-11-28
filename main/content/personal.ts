@@ -80,6 +80,10 @@ export const personalTopics: PersonalTopic[] = [
       "I’ve skied almost every winter since I was about six — purely for fun. My home turf is Tirol in Austria, above all the Zillertal.",
       "Next on the list: freeskiing, and a first trip to Norway.",
     ],
+    image: {
+      src: "/personal/skiing.jpg",
+      alt: "Marcel smiling in ski helmet and goggles, with snowy mountains behind him",
+    },
   },
   {
     slug: "fitness",
@@ -99,7 +103,7 @@ export const personalTopics: PersonalTopic[] = [
     ],
     links: [
       { href: "https://marcipane3.github.io/Citchen/", label: "Try the app" },
-      { href: "/projects#citchen", label: "More on the projects page" },
+      { href: "/projects/citchen", label: "Read the full story" },
     ],
   },
   {

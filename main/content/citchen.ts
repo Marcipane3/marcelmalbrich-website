@@ -96,6 +96,12 @@ export const product = {
     "Macros — added after friends asked for them",
     "Four languages: German, English, Spanish, Danish",
   ],
+  /** App screenshots shown under the feature list (files in main/public/citchen/). */
+  screens: [
+    { src: "/citchen/shopping-list.jpg", width: 652, height: 792, caption: "Shopping list, sorted by aisle", alt: "Citchen shopping list with items grouped by supermarket section and buttons to connect Google Drive or share a friends link" },
+    { src: "/citchen/cookbook.jpg", width: 642, height: 892, caption: "The cookbook — 105 recipes", alt: "Citchen cookbook screen listing recipes such as pizza dough, vinaigrette and tahini dressing, with filter chips" },
+    { src: "/citchen/ai-assistant.jpg", width: 660, height: 907, caption: "The AI assistant", alt: "Citchen AI assistant suggesting recipes such as Imam Bayildi and chickpea and spinach stew, with a chat box at the bottom" },
+  ],
   usage: {
     title: "How I really use it",
     text: "The shopping list, twice a week, for real shopping — it beats random lists and paper. The AI is my favourite part: mostly I let it generate a recipe, skim the result and cook it in my own, free style.",
