@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { aboutIntro, bio, skillsHeading, skillGroups, beyondWork } from "@/content/about";
+import { aboutIntro, aboutPhoto, bio, skillsHeading, skillGroups, beyondWork } from "@/content/about";
 import { TagList } from "@/components/TagList";
 
 // In the App Router, this file (app/about/page.tsx) automatically becomes the /about URL.
@@ -26,11 +27,25 @@ export default function AboutPage() {
         <p className="mt-4 text-[length:var(--text-lg)] text-ink-soft max-w-[44ch]">{aboutIntro.intro}</p>
       </header>
 
-      {/* Bio: one idea per paragraph, capped reading width */}
-      <section aria-label="Bio" className="mt-10 md:mt-12 max-w-[var(--container-sm)] space-y-5 text-[length:var(--text-lg)] text-ink">
-        {bio.map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
-        ))}
+      {/* Bio (one idea per paragraph) with a photo beside it on desktop, above it on mobile */}
+      <section aria-label="Bio" className="mt-10 md:mt-12 grid gap-8 md:gap-12 md:grid-cols-[3fr_2fr] md:items-start">
+        <div className="order-2 md:order-1 space-y-5 text-[length:var(--text-lg)] text-ink">
+          {bio.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+        <figure className="order-1 md:order-2">
+          <Image
+            src={aboutPhoto.src}
+            alt={aboutPhoto.alt}
+            width={aboutPhoto.width}
+            height={aboutPhoto.height}
+            priority
+            sizes="(min-width: 768px) 40vw, 100vw"
+            className="w-full h-auto rounded-[var(--radius-xl)] [box-shadow:var(--shadow-lg)]"
+          />
+          <figcaption className="mt-3 text-[length:var(--text-sm)] text-ink-soft">{aboutPhoto.caption}</figcaption>
+        </figure>
       </section>
 
       {/* Skills as pill rows, one row per group in content/about.ts */}

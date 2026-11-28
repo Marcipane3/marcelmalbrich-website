@@ -49,6 +49,8 @@ export type Project = {
   tags?: string[];
   /** Photo for the card. Leave out to show the “Photo coming soon” placeholder. */
   image?: ProjectImage;
+  /** Extra photos shown as a small row under “What it was”. */
+  gallery?: ProjectImage[];
   /** Optional outbound link. Leave out for no link. */
   link?: ProjectLink;
   /** Optional in-site page with the full story, e.g. "/projects/citchen". */
@@ -103,6 +105,20 @@ export const projects: Project[] = [
       src: "/projects/festivals.jpg",
       alt: "Evening crowd dancing in front of the lit stage at the “Hajo dreht auf” festival in Bordenau",
     },
+    gallery: [
+      {
+        src: "/projects/festival-stage-day.jpg",
+        alt: "Daytime crowd under string lights, cheering in front of the festival stage",
+      },
+      {
+        src: "/projects/festival-entrance.jpg",
+        alt: "The festival entrance at night: a gate with the name “HAYO” in glowing red letters",
+      },
+      {
+        src: "/projects/festival-crowd.jpg",
+        alt: "A packed, colourfully lit crowd celebrating in front of the stage at night",
+      },
+    ],
   },
   {
     slug: "citchen",

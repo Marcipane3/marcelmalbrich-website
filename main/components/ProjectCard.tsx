@@ -105,6 +105,25 @@ export function ProjectCard({ project }: { project: Project }) {
           <p className="text-ink-soft">{project.whatItWas}</p>
         </div>
 
+        {project.gallery && project.gallery.length > 0 && (
+          <ul aria-label="More photos" className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
+            {project.gallery.map((photo) => (
+              <li
+                key={photo.src}
+                className="relative aspect-[3/2] overflow-hidden rounded-[var(--radius-md)]"
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  sizes="(min-width: 640px) 30vw, 100vw"
+                  className="object-cover"
+                />
+              </li>
+            ))}
+          </ul>
+        )}
+
         <div className="grid gap-8 md:grid-cols-2 md:gap-10 mt-8">
           <BulletSection heading="What I did" items={project.whatIDid} />
           <BulletSection heading="What I learned" items={project.whatILearned} />
